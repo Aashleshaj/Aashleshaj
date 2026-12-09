@@ -33,7 +33,8 @@ I am a Software Engineer based in London, UK, with over 5.5 years of experience.
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![qTest](https://img.shields.io/badge/qTest-1E3A8A?style=for-the-badge)
 
-**Systems & Concepts** ![Odoo](https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white)
+**Systems & Concepts** 
+![Odoo](https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white)
 ![Agile](https://img.shields.io/badge/Agile-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 
@@ -51,15 +52,6 @@ I am a Software Engineer based in London, UK, with over 5.5 years of experience.
 
 ---
 
-### 📈 GitHub Stats
-
-<div align="center">
-  <!-- <img src="https://github-readme-stats.vercel.app/api?username=Aashleshaj&show_icons=true&theme=radical" alt="Aashlesha's GitHub Stats" /> -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aashleshaj&layout=compact&theme=radical" alt="Top Languages" />
-</div>
-
----
-
 ### 📫 Let's Connect!
 
 - 📍 **Location:** London, United Kingdom
@@ -67,3 +59,4 @@ I am a Software Engineer based in London, UK, with over 5.5 years of experience.
 - ✉️ **Email:** *(aashlesha111@gmail.com)*
 
 ⚡ *Fun Fact: I'm currently expanding my knowledge in AI and love solving tricky data validation puzzles!*
+
