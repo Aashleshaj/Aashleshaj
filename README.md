@@ -57,5 +57,4 @@ I am a Software Engineer based in London, UK, with over 5.5 years of experience.
 - 📍 **Location:** London, United Kingdom
 - 💼 **LinkedIn:** [Reach out to me on LinkedIn](#) *(www.linkedin.com/in/aashlesha-jadhav)*
 - ✉️ **Email:** *(aashlesha111@gmail.com)*
-
 ⚡ *Fun Fact: I'm currently expanding my knowledge in AI evaluating AI agent and love solving tricky data validation puzzles!*
